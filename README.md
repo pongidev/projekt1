@@ -1,2 +1,9 @@
 # projekt1
-Mali to do app 
+To do app
+Stack je:
+  html
+  css
+  react.js
+prvi projekt btw
+
+  
